@@ -1,0 +1,6 @@
+# 统一换行：仓库内文本用 LF；shell 脚本在 Windows 上也保持 LF
+* text=auto
+*.md text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
